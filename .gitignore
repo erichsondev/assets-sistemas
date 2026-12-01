@@ -1,0 +1,45 @@
+
+# ==================================================
+# Assets Sistemas - Git Ignore
+# ==================================================
+
+# Arquivos do Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Arquivos do macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Arquivos temporários e backups
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.old
+*~
+
+# Configurações de IDEs e editores
+.vscode/
+.idea/
+.history/
+
+# Logs
+*.log
+logs/
+
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Certificados e chaves privadas
+*.pem
+*.key
+*.pfx
+*.p12
