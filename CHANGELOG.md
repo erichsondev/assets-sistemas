@@ -9,15 +9,28 @@ adota o Versionamento Semântico (SemVer).
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-01
+
 ### Adicionado
 
 - Documentação principal do repositório (README.md).
 - Configuração de arquivos ignorados pelo Git (.gitignore).
 - Histórico oficial de alterações (CHANGELOG.md).
+- Diretrizes de contribuição (CONTRIBUTING.md).
+- Política de segurança (SECURITY.md).
 - Inventário dos recursos visuais existentes.
 - Diretrizes de manutenção e utilização dos recursos.
+- Padronização de nomenclatura e commits.
+- Diretrizes de backup e recuperação.
 
----
+### Recursos disponíveis
+
+- background-csc.jpg
+- background-pegasus.jpeg
+- beneficios-caixa-seguradora.png
+- beneficios-ticket.png
+- favicon.ico
+- logo-csc.png
 
 ## Diretrizes de versionamento
 
@@ -29,12 +42,12 @@ O versionamento segue o formato MAJOR.MINOR.PATCH:
 
 ## Categorias de alterações
 
-- Adicionado: novos recursos ou funcionalidades.
-- Alterado: modificações em recursos existentes.
-- Obsoleto: recursos que serão descontinuados.
-- Removido: recursos excluídos do repositório.
-- Corrigido: correções de problemas identificados.
-- Segurança: alterações relacionadas à segurança.
+- Adicionado
+- Alterado
+- Obsoleto
+- Removido
+- Corrigido
+- Segurança
 
 ## Referências
 
